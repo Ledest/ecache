@@ -1,5 +1,5 @@
 {application, ecache, [{description, "ecache - Erlang ETS Based Cache"},
-                       {vsn, "2.14.5"},
+                       {vsn, "2.14.6"},
                        {registered, []},
                        {applications, [kernel, stdlib]},
                        {modules, []},
