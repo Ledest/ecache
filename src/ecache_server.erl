@@ -330,7 +330,7 @@ time_diff(T2, T1) -> T2 - T1.
 kill_reapers(T) -> lists:foreach(fun kill_reaper/1, ets:select(T, [{#datum{reaper = '$1', _ = '_'}, [], ['$1']}])).
 
 -ifdef(OTP_RELEASE).
--if(OTP_RELEASE >= 21).
+-if(?OTP_RELEASE >= 21).
 -define(OTP_RELEASE_21, true).
 -endif.
 -endif.
